@@ -1,6 +1,6 @@
 # Animated Portfolio
 
-Rajan Yadav's new animated portfolio website — dark red and black design, inspired by the reference video. Single static page, animated and responsive.
+Er. Rajan Yadav's new animated portfolio website — dark red and black design, inspired by the reference video. Single static page, animated and responsive.
 
 ## What's inside
 
